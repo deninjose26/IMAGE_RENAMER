@@ -1,4 +1,0 @@
-PyQt5==5.15.9
-Pillow>=9.0.0
-google-auth
-openpyxl
